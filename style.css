@@ -14,18 +14,18 @@
       display: flex;
       justify-content: space-between;
       background-color: hsl(120, 100%, 10%);
-      /* background: linear-gradient(to bottom, #0047AB, rgba(0, 71, 171, 0.6)); */
       align-items: center;
 
       h1{
       background: linear-gradient(135deg, #0047AB, #00d2ff, #3a7bd5);
-
+      margin-left: 10px;   
       /* The Magic Trick */
       -webkit-background-clip: text; /* Clips background to text shape */
       background-clip: text;
       color: transparent;
       }
       p{
+      margin-right: 10px;   
       text-align: center;
       color: #00d2ff;
       margin-top: -8px;
@@ -51,6 +51,7 @@
       rgba(0, 51, 0, 0.8)   /* 20% transparent dark green */
       ), 
       url(./images/hero_section_image.jpeg);
+      background-repeat: no-repeat;
       padding: 300px;
       text-align: center;
       color: white;
@@ -98,6 +99,7 @@
       .menu{
       text-align: center;
       margin-top: 20px;
+      align-items: center;
 
       h1{
       color: black;
@@ -109,11 +111,14 @@
       }
 
       .menu_box{
-      display: grid;
-      width: 1000px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      /* display: grid;
       grid-template-columns: 1fr 1fr 1fr 1fr;
       grid-template-rows: 1fr;
       gap: 10px;
+      width: 1000px; */
       margin: 20px;
       }
       .first_menu{
@@ -182,15 +187,13 @@
       .about_us{
       display: flex;
       background-color: white;
+      justify-content: center;
+      gap: 20px;
       margin-top: 50px;
-      position: relative;
       border-radius: 24px;
       img{
       width: 550px;
       height: 250px;
-      position: absolute;
-      bottom: 0;
-      right: 10px;
       border-radius: 20px;
       object-fit: cover;
       }
@@ -199,8 +202,8 @@
       .all_story{
       display: flex;
       flex-direction: column;
-      margin-top: 40px;
-      margin-left: 20px;
+      /* margin-top: 40px;
+      margin-left: 20px; */
       span{
       color: orangered;
       }
@@ -272,7 +275,8 @@
 
       .contact_us_box{
       display: flex;
-      justify-content: space-around;
+      justify-content: center;
+      gap: 550px;
       }
 
       form{
@@ -342,59 +346,74 @@
       gap: 10px;
       }
 
-     .copyright{
+      .copyright{
       color: whitesmoke;
       }
 
-   /*This is the design for the mobile responsiveness*/
+      /*This is the design for the mobile responsiveness*/
       @media screen and (max-width :576px){
-         .Hero{
-         display: flex;
-         align-items: center;   
-         flex-direction: column;
-         gap: 10px;
-            h1{
-               text-wrap: nowrap;
-               font-size: 35px;
-            }
-            h2{
-               font-size: 25px;
-               text-wrap: nowrap;
-            }
-            p{
-               font-size: 13px;
-               text-wrap: nowrap;
-            }
-            .order{
-               text-wrap: nowrap;
-               padding-left: 80px;
-               padding-right: 80px;
-            }
-            .view{
-               text-wrap: nowrap;
-               padding-left: 80px;
-               padding-right: 80px;
-            }
-         }
-         .menu_box{
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            width: 550px;
-            margin-left: 150px;
-            margin-right: 150px;
-         }
-         .about_us{
-            display: flex;
-            flex-direction: column;
-            gap: 300px;
-         }
-         .contact_us_box{
-            display: flex;
-            flex-direction: column;
-            justify-self: center;
-            gap: 20px;
-         }
+      .Hero{
+      display: flex;
+      align-items: center;  
+      padding: 60px 20px; /* Much smaller padding for mobile */
+      box-sizing: border-box; /* Ensures padding doesn't add to the width */
+      overflow: hidden;
+      flex-direction: column;
+      background-repeat: no-repeat;
+      gap: 10px;
+      h1{
+      text-wrap: nowrap;
+      font-size: 35px;
+      }
+      h2{
+      font-size: 25px;
+      text-wrap: nowrap;
+      }
+      p{
+      font-size: 13px;
+      text-wrap: nowrap;
+      }
+      .order{
+      text-wrap: nowrap;
+      padding-left: 80px;
+      padding-right: 80px;
+      }
+      .view{
+      text-wrap: nowrap;
+      padding-left: 80px;
+      padding-right: 80px;
+      }
+      }
+      .menu_box{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      }
+      .about_us{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+      }
+      .contact_us_box{
+      display: flex;
+      flex-direction: column;
+      justify-self: center;
+      gap: 20px;
+      }
+      .footer_design{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+
+        .icon{
+               margin-bottom: 10px;
+        }
+      }
       }
 
 
