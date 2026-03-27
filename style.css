@@ -43,6 +43,62 @@
       color: white;
       }
 
+      nav ul a:hover{
+      background: linear-gradient(135deg, #0047AB, #00d2ff, #3a7bd5);
+      margin-left: 10px;   
+      /* The Magic Trick */
+      -webkit-background-clip: text; /* Clips background to text shape */
+      background-clip: text;
+      color: transparent;
+      transition: color 0.3s ease
+      }
+
+      .toggle_btn{
+        color: orangered;
+        font-size: 25px;
+        cursor: pointer;
+        display: none;
+        }
+        /*The dropdown menu*/
+         .dropdown_menu{
+        display: none;
+        position: absolute;
+        right: 50px;
+        top: 60px;
+        height: 0;
+        width: 300px;
+        background: rgba(255,255,255,0.1);
+        backdrop-filter: blur(15px);
+        border-radius: 10px;
+        overflow: hidden;
+        transition: height 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .dropdown_menu li a{
+        text-decoration: none;
+        color: black;
+        }
+        .dropdown_menu li{
+        list-style: none;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        }
+
+        .dropdown_menu.open{
+        height: 240px;
+        }
+
+       .dropdown_menu li a:hover{
+        background: linear-gradient(135deg, #0047AB, #00d2ff, #3a7bd5);
+      margin-left: 10px;   
+      /* The Magic Trick */
+      -webkit-background-clip: text; /* Clips background to text shape */
+      background-clip: text;
+      color: transparent;
+      transition: color 0.3s ease
+      }
+
       /*This is the Hero section */
       .Hero{
       background-image: 
@@ -351,7 +407,19 @@
       }
 
       /*This is the design for the mobile responsiveness*/
-      @media screen and (max-width :576px){
+   @media screen and (max-width :576px){
+    .toggle_btn{
+      display: block;
+        }
+
+        .dropdown_menu{
+        display: block;
+        z-index: 4;
+        }
+
+        nav{
+        display: none;
+        }
       .Hero{
       display: flex;
       align-items: center;  
@@ -362,16 +430,17 @@
       background-repeat: no-repeat;
       gap: 10px;
       h1{
-      text-wrap: nowrap;
+      text-wrap: wrap;
       font-size: 35px;
       }
       h2{
       font-size: 25px;
-      text-wrap: nowrap;
       }
       p{
+      text-wrap: wrap;
       font-size: 13px;
-      text-wrap: nowrap;
+      text-align: left;
+
       }
       .order{
       text-wrap: nowrap;
@@ -417,19 +486,4 @@
       }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+   
